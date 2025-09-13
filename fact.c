@@ -11,5 +11,6 @@ void main()
   f=f*n--;
   
   printf("\nFact=%d",f);
+  printf("\nThank You");
   }
   
